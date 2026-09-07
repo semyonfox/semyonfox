@@ -6,7 +6,7 @@ Computer Science & IT student at the University of Galway. I build and operate s
 
 ## Selected work
 
-- **[OghmaNotes](https://github.com/semyonfox/oghma)** — deployed study workspace with Canvas imports, semantic search and RAG chat. Built around TypeScript, PostgreSQL/pgvector, Redis/BullMQ workers, Docker and Jenkins CI/CD.
+- **[OghmaNotes](https://github.com/semyonfox/oghma)** — deployed study workspace with Canvas imports, semantic search and RAG chat. Built around TypeScript, PostgreSQL, Qdrant, Redis/BullMQ workers, Docker and Jenkins CI/CD.
 - **[Irish Rail Nabber](https://github.com/semyonfox/irish-rail-nabber)** — real-time transport-data platform: a Python collector writes to TimescaleDB; a Rust API and live dashboard serve the resulting data.
 - **[Canvas MCP](https://github.com/semyonfox/canvas-mcp)** — TypeScript Model Context Protocol server for Canvas LMS, with a documented tool surface, permission boundaries and mocked unit tests.
 - **[Site Watchdog](https://github.com/semyonfox/cf_ai_watchdog)** — Cloudflare Workers and Durable Objects application for scheduled site checks, security-header auditing and real-time monitoring analytics.
