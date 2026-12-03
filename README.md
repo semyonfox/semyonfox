@@ -19,7 +19,7 @@ Alongside university, I am Treasurer of the University of Galway Computer Societ
 
 ## 2026 in code
 
-[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=semyonfox&theme=0)](https://git-wrapped.com/profiles/semyonfox)
+[![My 2026 GitHub Wrapped](assets/wrapped-2026.png)](https://git-wrapped.com/profiles/semyonfox)
 
 ## Find me
 
