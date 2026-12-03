@@ -17,6 +17,10 @@ I enjoy the work around a feature as much as the feature itself: clear system bo
 
 Alongside university, I am Treasurer of the University of Galway Computer Society and run a small self-hosted environment for learning about containers, networking, storage and operations.
 
+## 2026 in code
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=semyonfox&theme=0)](https://git-wrapped.com/profiles/semyonfox)
+
 ## Find me
 
 - Portfolio and CV: [semyon.ie](https://semyon.ie)
