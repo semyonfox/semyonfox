@@ -1,17 +1,17 @@
 # Semyon Fox
 
-Computer Science & IT student at the University of Galway. I build and operate software across backend services, data pipelines, cloud infrastructure and developer tooling.
+Computer Science and IT student at the University of Galway. I build and operate software across backend services, data pipelines, cloud infrastructure and developer tooling.
 
 ## Selected work
 
-- **[OghmaNotes](https://github.com/semyonfox/oghma)** — deployed study workspace with Canvas imports, semantic search and RAG chat. Built around TypeScript, PostgreSQL, Qdrant, Redis/BullMQ workers, Docker and Jenkins CI/CD.
-- **[Irish Rail Nabber](https://github.com/semyonfox/irish-rail-nabber)** — real-time transport-data platform: a Python collector writes to TimescaleDB; a Rust API and live dashboard serve the resulting data.
-- **[Canvas MCP](https://github.com/semyonfox/canvas-mcp)** — TypeScript Model Context Protocol server for Canvas LMS, with a documented tool surface, permission boundaries and mocked unit tests.
-- **[Site Watchdog](https://github.com/semyonfox/cf_ai_watchdog)** — Cloudflare Workers and Durable Objects application for scheduled site checks, security-header auditing and real-time monitoring analytics.
+- **[OghmaNotes](https://github.com/semyonfox/oghma)**. A study workspace with Canvas imports, semantic search and cited RAG chat. It is a Next.js and TypeScript app on PostgreSQL and Qdrant, with a Redis/BullMQ worker for imports and indexing. GitHub Actions runs the checks and Jenkins builds and deploys the Docker images. It started as a University of Galway team project with Samuel Regan and Shreyansh Singh.
+- **[Irish Rail Nabber](https://github.com/semyonfox/irish-rail-nabber)**. A rail and bus data platform. Python daemons collect live Irish Rail data and NTA GTFS feeds into TimescaleDB, and a React dashboard reads it through a Rust GraphQL and REST API.
+- **[Canvas MCP](https://github.com/semyonfox/canvas-mcp)**. An MCP server that lets Claude or Codex read your Canvas courses, deadlines, grades and feedback with your own token. It is read-only by default, ships on npm as `@semyonfox/canvas-mcp`, and pulls together tool designs from a dozen community Canvas MCP servers.
+- **[Site Watchdog](https://github.com/semyonfox/cf_ai_watchdog)**. A chat agent on Cloudflare Workers and Durable Objects. Give it a URL and it checks response time, audits nine security headers and charts the history. It can also schedule recurring checks.
 
 ## What I care about
 
-I enjoy the work around a feature as much as the feature itself: clear system boundaries, useful data models, safe deployments, failure handling, observability and the debugging that follows a real system into production.
+I enjoy the work around a feature as much as the feature itself, which means data models, deployments, failure handling and debugging things once they are live.
 
 Alongside university, I am Treasurer of the University of Galway Computer Society and run a small self-hosted environment for learning about containers, networking, storage and operations.
 
