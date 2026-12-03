@@ -2,8 +2,6 @@
 
 Computer Science & IT student at the University of Galway. I build and operate software across backend services, data pipelines, cloud infrastructure and developer tooling.
 
-**Seeking a Jan–Aug 2027 software engineering / platform / SRE placement.**
-
 ## Selected work
 
 - **[OghmaNotes](https://github.com/semyonfox/oghma)** — deployed study workspace with Canvas imports, semantic search and RAG chat. Built around TypeScript, PostgreSQL, Qdrant, Redis/BullMQ workers, Docker and Jenkins CI/CD.
